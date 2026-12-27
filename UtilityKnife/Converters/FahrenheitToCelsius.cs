@@ -4,7 +4,7 @@ namespace UtilityKnife.Converters
     {
         public double FahrenheitToCelsiusConverter(double fahrenheitTemp)
         {
-            double fahrenheitTemp = 0.0;
+            double _fahrenheitTemp = 0.0;
             double _celsius = 0.0;
             return _celsius;
         }
